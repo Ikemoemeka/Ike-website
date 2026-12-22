@@ -1,0 +1,21 @@
+---
+import '../styles/global.css';
+const { title } = Astro.props;
+const nav = [['/listen','Listen'],['/shop','Beats'],['/about','About'],['/contact','Contact']];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} | Artist Name</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" />
+</head>
+<body>
+  <header><a class="brand" href="/">Artist Name</a>
+    <nav>{nav.map(([href, label]) => <a href={href}>{label}</a>)}</nav>
+  </header>
+  <main><slot /></main>
+  <footer>© 2026 Artist Name</footer>
+</body>
+</html>

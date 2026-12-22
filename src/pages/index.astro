@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Home">
+  <h1>Artist Name</h1>
+  <p>Beats and music. Tap the pads.</p>
+  <div class="steps" aria-label="Step pattern"></div>
+  <p><a class="button" href="/shop">Browse beats</a></p>
+  <script>
+    const row = document.querySelector(".steps");
+    for (let i = 0; i < 16; i++) {
+      const pad = document.createElement("button");
+      pad.setAttribute("aria-label", `Step ${i + 1}`);
+      pad.setAttribute("aria-pressed", String(i % 4 === 0));
+      pad.onclick = () => pad.setAttribute("aria-pressed", String(pad.getAttribute("aria-pressed") !== "true"));
+      row?.append(pad);
+    }
+  </script>
+</Base>
