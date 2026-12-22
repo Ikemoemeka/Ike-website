@@ -35,3 +35,4 @@ h3{margin:0;font-size:clamp(2rem,5vw,3.5rem);font-stretch:125%;line-height:1}
 .latest{margin:4rem 0 2rem;font-size:1.75rem}
 .cover{width:min(22rem,80vw);aspect-ratio:1;object-fit:cover}
 .portrait{width:min(22rem,100%);aspect-ratio:4/5;background:var(--ink) url('/about.jpg') center/cover}
+.rows a{overflow-wrap:anywhere}
