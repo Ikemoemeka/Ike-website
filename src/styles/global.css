@@ -21,3 +21,22 @@ figcaption{margin-top:.75rem;font-weight:800}
 .rows li{display:flex;justify-content:space-between;gap:1rem;padding:1.25rem 0;border-bottom:1px solid;font-size:1.5rem}
 footer{padding:2rem 5vw;border-top:1px solid}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ticker{overflow:hidden;background:var(--ink);color:var(--bg);white-space:nowrap;padding:.9rem 0;font-weight:900;font-stretch:125%;text-transform:uppercase;font-size:1.5rem}
+.ticker div{display:flex;width:max-content;animation:roll 24s linear infinite}
+.ticker span{padding-right:.4em}
+@keyframes roll{to{transform:translateX(-50%)}}
+.dark{background:var(--ink);color:var(--paper)}
+.dark h2{color:var(--bg)}
+.release{display:flex;flex-wrap:wrap;gap:3rem;align-items:center}
+.record{width:min(22rem,80vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#000 0 3px,#2b1c10 4px 6px)}
+.record span{width:42%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--bg);color:var(--ink);font-weight:900;line-height:1.1}
+.release:hover .record{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+h3{margin:0;font-size:clamp(2rem,5vw,3.5rem);font-stretch:125%;line-height:1}
+.buttons{display:flex;flex-wrap:wrap;gap:1rem}
+.buttons a{padding:.8rem 1.4rem;border:2px solid var(--bg);border-radius:2rem;font-weight:800}
+.buttons a:hover{background:var(--bg);color:var(--ink)}
+.dark a:focus-visible{outline-color:var(--bg)}
+.rows a{flex:1}
+.rows li:hover{padding-left:1rem;transition:padding .2s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div,.release:hover .record{animation:none}}
