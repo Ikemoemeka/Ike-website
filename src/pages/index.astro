@@ -1,19 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Home">
-  <h1>Artist Name</h1>
-  <p>Beats and music. Tap the pads.</p>
-  <div class="steps" aria-label="Step pattern"></div>
-  <p><a class="button" href="/shop">Browse beats</a></p>
-  <script>
-    const row = document.querySelector(".steps");
-    for (let i = 0; i < 16; i++) {
-      const pad = document.createElement("button");
-      pad.setAttribute("aria-label", `Step ${i + 1}`);
-      pad.setAttribute("aria-pressed", String(i % 4 === 0));
-      pad.onclick = () => pad.setAttribute("aria-pressed", String(pad.getAttribute("aria-pressed") !== "true"));
-      row?.append(pad);
-    }
-  </script>
+<Base title="Artist Name | Producer">
+<main>
+  <div class="hero" id="home"><h1>Artist Name</h1><p>Producer and artist</p></div>
+  <section id="about"><h2>About</h2>
+    <div class="split"><div class="photo">Portrait</div>
+    <p>Your story goes here: where you are from, how you started, what your music sounds like and who you have worked with.</p></div>
+  </section>
+  <section id="music"><h2>Music</h2>
+    <div class="grid">
+      <figure><div class="photo square">Cover art</div><figcaption>Release one</figcaption></figure>
+      <figure><div class="photo square">Cover art</div><figcaption>Release two</figcaption></figure>
+      <figure><div class="photo square">Cover art</div><figcaption>Release three</figcaption></figure>
+    </div>
+  </section>
+  <section id="beats"><h2>Beats</h2>
+    <ul class="rows"><li><span>Beat one</span><span>Coming soon</span></li><li><span>Beat two</span><span>Coming soon</span></li><li><span>Beat three</span><span>Coming soon</span></li></ul>
+  </section>
+  <section id="contact"><h2>Contact</h2>
+    <ul class="rows"><li>Email</li><li>Instagram</li><li>TikTok</li></ul>
+  </section>
+</main>
 </Base>
