@@ -49,3 +49,4 @@ header{background:#aec0f2}
 .hero{min-height:88vh;min-height:88svh;color:var(--ink);text-shadow:none;background:url('/hero.jpg') 76% center/auto 100% no-repeat,#cdced5}
 .hero h1{color:var(--ink);font-size:clamp(3rem,8vw,7.5rem)}
 @media (max-width:700px){.hero{background-position:76% top;background-size:auto 76%}}
+.portrait{background:var(--ink) url('/about.jpg') center 65%/cover}
