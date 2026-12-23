@@ -1,9 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
+import { readdirSync } from 'node:fs';
+const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.test(f)).sort().map((f) => `/hero/${f}`);
 ---
 <Base title="Ike Moemeka | Producer and multi-instrumentalist">
 <main>
-  <div class="hero" id="home"><h1>Ike Moemeka</h1><p>Producer, multi-instrumentalist and arranger</p></div>
+  <div class="hero" id="home"><h1><button class="swap" type="button" title="Change photo">Ike Moemeka</button></h1><p>Producer, multi-instrumentalist and arranger</p></div>
+  <script is:inline define:vars={{ photos }}>
+    (() => {
+      const hero = document.getElementById('home');
+      let current = Math.floor(Math.random() * photos.length);
+      const show = () => hero.style.setProperty('--photo', `url("${photos[current]}")`);
+      const next = () => {
+        if (photos.length < 2) return;
+        current = (current + 1 + Math.floor(Math.random() * (photos.length - 1))) % photos.length;
+        show();
+      };
+      show();
+      document.querySelectorAll('.swap, header a[href="#home"]').forEach((el) => el.addEventListener('click', next));
+    })();
+  </script>
   <section id="music" class="dark"><h2>Music</h2>
     <p class="buttons"><a href="https://open.spotify.com/search/Ike%20Moemeka">Spotify</a><a href="https://music.apple.com/us/search?term=Ike%20Moemeka">Apple Music</a></p>
     <h3 class="latest">Latest release</h3>
