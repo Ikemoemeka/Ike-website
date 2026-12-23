@@ -50,3 +50,4 @@ header{background:#aec0f2}
 .hero h1{color:var(--ink);font-size:clamp(3rem,8vw,7.5rem)}
 @media (max-width:700px){.hero{background-position:76% top;background-size:auto 76%}}
 .portrait{background:var(--ink) url('/about.jpg') center 65%/cover}
+.bio{max-width:34rem;font-size:1.5rem;line-height:1.5;margin:2rem 0 0}
