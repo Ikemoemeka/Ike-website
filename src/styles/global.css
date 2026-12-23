@@ -34,7 +34,7 @@ h3{margin:0;font-size:clamp(2rem,5vw,3.5rem);font-stretch:125%;line-height:1}
 .soon{font-size:1.5rem;margin:0}
 .latest{margin:4rem 0 2rem;font-size:1.75rem}
 .cover{width:min(22rem,80vw);aspect-ratio:1;object-fit:cover}
-.portrait{width:min(22rem,100%);aspect-ratio:4/5;background:var(--ink) url('/about.jpg') center/cover}
+.portrait{width:min(22rem,100%);aspect-ratio:4/5;background:var(--ink) url('/about.jpg') center 30%/cover}
 .rows a{overflow-wrap:anywhere}
 .release{flex-direction:column;align-items:flex-start;gap:2rem}
 .play{display:block;width:min(26rem,100%);text-align:center;padding:1.4rem 2rem;border-radius:3rem;background:var(--bg);color:var(--ink);font-size:1.6rem;font-weight:900;text-transform:uppercase}
