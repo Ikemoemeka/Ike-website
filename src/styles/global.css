@@ -38,3 +38,9 @@ footer{padding:2rem 5vw;background:var(--teal);color:var(--cream)}
 @media (max-width:700px){.hero{background-position:76% top;background-size:auto 74%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.record{animation:none}}
 .swap{font:inherit;text-transform:inherit;letter-spacing:inherit;line-height:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.release{flex-direction:row;flex-wrap:wrap;align-items:center;gap:2rem 4rem}
+.media{display:flex;flex-direction:column;gap:2rem;width:min(26rem,100%)}
+.media .play,.media .record{width:100%}
+.info{flex:1 1 16rem}
+.info h3{font-size:clamp(2.5rem,6vw,5rem);color:var(--peach)}
+.info p{font-size:1.35rem;margin:1rem 0 0}
