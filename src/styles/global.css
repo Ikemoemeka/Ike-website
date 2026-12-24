@@ -52,3 +52,5 @@ footer{padding:2rem 5vw;background:var(--teal);color:var(--cream)}
 @media (prefers-reduced-motion:reduce){.fade{animation-duration:1ms}}
 .shop{display:block;width:min(26rem,100%);text-align:center;padding:1.4rem 2rem;border-radius:3rem;background:var(--teal);color:var(--cream);font-size:1.6rem;font-weight:900;text-transform:uppercase}
 .shop:hover{background:var(--orange)}
+.clearance{max-width:34rem;margin:1.5rem 0 0;font-size:.95rem}
+.clearance a{text-decoration:underline;overflow-wrap:anywhere}
