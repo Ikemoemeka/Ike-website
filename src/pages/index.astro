@@ -14,7 +14,17 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
       const next = () => {
         if (photos.length < 2) return;
         current = (current + 1 + Math.floor(Math.random() * (photos.length - 1))) % photos.length;
-        show();
+        const picked = current;
+        const img = new Image();
+        img.onload = () => {
+          if (picked !== current) return;
+          const layer = document.createElement('div');
+          layer.className = 'fade';
+          layer.style.setProperty('--photo', `url("${photos[picked]}")`);
+          layer.addEventListener('animationend', () => { show(); layer.remove(); });
+          hero.append(layer);
+        };
+        img.src = photos[picked];
       };
       show();
       document.querySelectorAll('.swap, header a[href="#home"]').forEach((el) => el.addEventListener('click', next));
