@@ -5,7 +5,7 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
 ---
 <Base title="Ike Moemeka | Producer and multi-instrumentalist">
 <main>
-  <div class="hero" id="home"><h1><button class="swap" type="button" title="Change photo">Ike Moemeka</button></h1><p>Producer, multi-instrumentalist and arranger</p></div>
+  <div class="hero" id="home"><h1><button class="swap" type="button" title="Change photo">Ike Moemeka</button></h1></div>
   <script is:inline define:vars={{ photos }}>
     (() => {
       const hero = document.getElementById('home');
@@ -22,16 +22,16 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
   </script>
   <section id="music" class="dark"><h2>Music</h2>
     <p class="buttons"><a href="https://open.spotify.com/search/Ike%20Moemeka">Spotify</a><a href="https://music.apple.com/us/search?term=Ike%20Moemeka">Apple Music</a></p>
-    <h3 class="latest">Latest release</h3>
+    <h3 class="latest">Latest release: Little Secret</h3>
     <div class="release">
       <a class="play" href="https://distrokid.com/hyperfollow/ikemoemekaandlexbratcher/little-secret">▶ Listen now</a>
       <a class="record" href="https://distrokid.com/hyperfollow/ikemoemekaandlexbratcher/little-secret" tabindex="-1" aria-hidden="true"><img class="cover" src="/cover.jpg" alt=""></a>
     </div>
   </section>
   <section id="about"><h2>About</h2>
-    <div class="portrait" role="img" aria-label="Home studio with keyboards and speakers"></div><p class="bio">bio tbd</p>
+    <div class="portrait" role="img" aria-label="Home studio with keyboards and speakers"></div><p class="bio">Ike Moemeka is a Producer, Artist, and Instrumentalist from Connecticut who makes soulful music informed by the meditative harmonies and timbres of jazz. Known for his collaborations with his peers from Berklee College of Music, Ike’s work has garnered recognition from musical icons including Ty Dolla $ign, DJ Jazzy Jeff, and Jamie Foxx.</p>
   </section>
-  <section id="beats"><h2>Beats</h2>
+  <section id="beats"><h2>Shop</h2>
     <p class="soon">Coming soon.</p>
   </section>
   <section id="contact"><h2>Contact</h2>

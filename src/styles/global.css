@@ -8,7 +8,6 @@ nav{display:flex;gap:1.5rem}
 h1,h2,h3{text-transform:uppercase;font-stretch:125%;font-weight:900;line-height:.95;margin:0}
 .hero{min-height:88vh;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end;padding:5vw;background:var(--photo, url('/hero/01.jpg')) 76% center/auto 100% no-repeat,var(--backdrop)}
 .hero h1{font-size:clamp(3rem,7.2vw,7rem)}
-.hero p{margin:1rem 0 0;font-size:1.25rem;font-weight:700;color:var(--orange)}
 section{padding:6rem 5vw}
 h2{font-size:clamp(2rem,6vw,4.5rem);margin-bottom:3rem}
 h3{font-size:1.75rem}
@@ -27,7 +26,7 @@ h3{font-size:1.75rem}
 #about{display:flex;flex-wrap:wrap;gap:3rem;align-items:center;background:var(--blue)}
 #about h2{width:100%;margin:0}
 .portrait{width:min(22rem,100%);aspect-ratio:4/5;background:url('/about.jpg') center 65%/cover}
-.bio{flex:1 1 16rem;margin:0;font-size:1.5rem}
+.bio{flex:1 1 16rem;max-width:38rem;margin:0;font-size:1.35rem}
 #beats{background:var(--peach)}
 .soon{font-size:1.5rem;margin:0}
 .rows{list-style:none;margin:0;padding:0}
