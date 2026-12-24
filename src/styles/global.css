@@ -44,3 +44,4 @@ footer{padding:2rem 5vw;background:var(--teal);color:var(--cream)}
 .info{flex:1 1 16rem}
 .info h3{font-size:clamp(2.5rem,6vw,5rem);color:var(--peach)}
 .info p{font-size:1.35rem;margin:1rem 0 0}
+.play{background:#e3992f;color:#2b1608}.play:hover{background:#f2c24a}
