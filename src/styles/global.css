@@ -54,3 +54,10 @@ footer{padding:2rem 5vw;background:var(--teal);color:var(--cream)}
 .shop:hover{background:var(--orange)}
 .clearance{max-width:34rem;margin:1.5rem 0 0;font-size:.95rem}
 .clearance a{text-decoration:underline;overflow-wrap:anywhere}
+.release{display:grid;grid-template-columns:minmax(0,26rem) minmax(0,1fr);align-items:center;gap:2rem clamp(1rem,4vw,4rem)}
+.media{display:contents}
+.media .play{grid-column:1/-1;width:min(26rem,100%)}
+.media .record,.info{grid-row:2}
+.info h3{font-size:clamp(1.5rem,6vw,5rem)}
+.info p{font-size:clamp(.95rem,2vw,1.35rem)}
+@media (max-width:700px){.release{grid-template-columns:repeat(2,minmax(0,1fr))}}
