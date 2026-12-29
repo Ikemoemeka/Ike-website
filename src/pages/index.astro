@@ -44,11 +44,11 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
   <script is:inline>
     (() => {
       const photo = document.querySelector('.portrait');
-      const photos = ['/about.jpg', '/about-2.jpg'];
+      const photos = ['/about.jpg', '/about-2.jpg', '/about-3.jpg'];
       let current = Math.floor(Math.random() * photos.length);
       const show = () => photo.style.setProperty('--about', `url("${photos[current]}")`);
       photo.addEventListener('click', () => {
-        current = 1 - current;
+        current = (current + 1) % photos.length;
         show();
         if (!matchMedia('(prefers-reduced-motion: reduce)').matches) photo.animate([{ opacity: .3 }, { opacity: 1 }], 250);
       });
