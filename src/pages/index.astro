@@ -40,21 +40,7 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
     </div>
   </section>
   <section id="about"><h2>About</h2>
-    <button class="portrait" type="button" aria-label="Ike Moemeka in his home studio. Change photo"></button><p class="bio">Ike Moemeka is a Producer, Artist, and Instrumentalist from Connecticut who makes soulful music informed by the meditative harmonies and timbres of jazz. Known for his collaborations with his peers from Berklee College of Music, Ike’s work has garnered recognition from musical icons including Ty Dolla $ign, DJ Jazzy Jeff, and Jamie Foxx.</p>
-  <script is:inline>
-    (() => {
-      const photo = document.querySelector('.portrait');
-      const photos = ['/about.jpg', '/about-2.jpg', '/about-3.jpg', '/about-4.jpg', '/about-5.jpg', '/about-6.jpg'];
-      let current = Math.floor(Math.random() * photos.length);
-      const show = () => photo.style.setProperty('--about', `url("${photos[current]}")`);
-      photo.addEventListener('click', () => {
-        current = (current + 1) % photos.length;
-        show();
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) photo.animate([{ opacity: .3 }, { opacity: 1 }], 250);
-      });
-      show();
-    })();
-  </script>
+    <div class="portrait" role="img" aria-label="Ike Moemeka with a guitar in his home studio"></div><p class="bio">Ike Moemeka is a Producer, Artist, and Instrumentalist from Connecticut who makes soulful music informed by the meditative harmonies and timbres of jazz. Known for his collaborations with his peers from Berklee College of Music, Ike’s work has garnered recognition from musical icons including Ty Dolla $ign, DJ Jazzy Jeff, and Jamie Foxx.</p>
   </section>
   <section id="beats"><h2>Shop</h2>
     <a class="shop" href="https://untitled.stream/u/Ike.moemeka">Shop beats</a><p class="clearance">All beats are non-exclusive. Any beats by Ike Moemeka used in a release on an independent or major label must be cleared by Ike Moemeka. For clearance, contact <a href="mailto:ikemoemeka.buis@gmail.com">ikemoemeka.buis@gmail.com</a>.</p>
