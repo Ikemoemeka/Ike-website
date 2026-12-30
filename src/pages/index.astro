@@ -44,7 +44,7 @@ const photos = readdirSync('public/hero').filter((f) => /\.(jpe?g|webp|png)$/i.t
   <script is:inline>
     (() => {
       const photo = document.querySelector('.portrait');
-      const photos = ['/about.jpg', '/about-2.jpg', '/about-3.jpg', '/about-4.jpg', '/about-5.jpg'];
+      const photos = ['/about.jpg', '/about-2.jpg', '/about-3.jpg', '/about-4.jpg', '/about-5.jpg', '/about-6.jpg'];
       let current = Math.floor(Math.random() * photos.length);
       const show = () => photo.style.setProperty('--about', `url("${photos[current]}")`);
       photo.addEventListener('click', () => {
